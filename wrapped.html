@@ -363,7 +363,7 @@ body.sq .gs-from{left:0;right:0;text-align:center;bottom:14px}
     <span class="brand" data-k="brand"></span>
     <span class="right">
       <span class="seg" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="pt">PT</button></span>
-      <a class="skip" href="./" data-k="skip"></a>
+      <a class="skip" href="https://eddieatadapty.github.io/kwai-flow-rebuild/" data-k="skip"></a>
     </span>
   </div>
 </main>
@@ -512,8 +512,8 @@ body.sq .gs-from{left:0;right:0;text-align:center;bottom:14px}
       <div class="h mt1 rv" style="--d:100;font-size:10.6cqw" data-k="c11h"></div>
       <div class="p mt2 rv" style="--d:250" data-k="c11p"></div>
       <div class="btns rv" style="--d:400;margin-top:5cqw">
-        <a class="btn" href="./?view=proto" data-href="proto"><span data-k="b1"></span><span>→</span></a>
-        <a class="btn ghost" href="./"><span data-k="b2"></span><span>→</span></a>
+        <a class="btn" href="https://eddieatadapty.github.io/kwai-flow-rebuild/?view=proto" data-href="proto"><span data-k="b1"></span><span>→</span></a>
+        <a class="btn ghost" href="https://eddieatadapty.github.io/kwai-flow-rebuild/"><span data-k="b2"></span><span>→</span></a>
         <a class="btn ghost" href="https://adapty.io/schedule-demo/" target="_blank" rel="noopener"><span data-k="b3"></span><span>↗</span></a>
       </div>
       <button class="replay rv" style="--d:500" id="replay" data-k="replay"></button>
@@ -662,7 +662,7 @@ function applyText(){
   document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
   $$('[data-k]').forEach(el => { const v = T[lang][el.dataset.k]; if (v != null) el.innerHTML = v; });
   $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-  $$('[data-href="proto"]').forEach(a => a.href = './?view=proto&lang=' + lang);
+  $$('[data-href="proto"]').forEach(a => a.href = 'https://eddieatadapty.github.io/kwai-flow-rebuild/?view=proto&lang=' + lang);
   $$('[data-count]').forEach(el => el.textContent = fmt(+el.dataset.count, +(el.dataset.dec||0)));
 }
 const fmt = (v, dec) => dec ? v.toFixed(dec).replace('.', lang === 'pt' ? ',' : '.') : Math.round(v).toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US');
