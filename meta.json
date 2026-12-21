@@ -1,0 +1,48 @@
+{
+  "flows": [
+    {
+      "channel": "Meta",
+      "headline": "Your time earns coins.",
+      "paywall_opens_on": "10 Diamonds at R$ 0,90, after Day 1 of the daily bonus is checked in and a LIVE is open",
+      "note": "from the “Seu tempo rende moedas!” ad: asks “What do you like to watch most?” in the listing’s own categories"
+    },
+    {
+      "channel": "Meta",
+      "headline": "Today’s games, on Kwai.",
+      "paywall_opens_on": "all four Diamonds packs with 70 Diamonds for R$ 6,50 picked, after the first challenge is sent on WhatsApp",
+      "note": "from the “Baixe o Kwai e jogue os jogos do momento” ad: asks “Which game do you follow?” (Free Fire, Minecraft)"
+    },
+    {
+      "channel": "Meta",
+      "headline": "Live on Kwai, tonight at 7:15.",
+      "paywall_opens_on": "a recharge sheet over the LIVE, “Your gift goes to this LIVE”, 70 Diamonds picked; ✕ goes back to the LIVE",
+      "note": "from the #PrêmioKwai2026 post: the 19h15 reminder set and @marifernandez, @bondedotigrao and @samba90graus followed before any price"
+    }
+  ],
+  "prices": {
+    "diamonds": "10 for R$ 0,90 · 70 for R$ 6,50 · 490 for R$ 44,00 · 1400 for R$ 125,90",
+    "trial": "none",
+    "source": "Brazilian App Store listing, In-App Purchases (Kwai - Vídeo & Bônus Diário), read 21 December 2026"
+  },
+  "today": {
+    "text": "every install meets the same For you feed, whatever the ad, as the App Store listing shows it",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "What do you like to watch most?",
+    "Which game do you follow?",
+    "Which LIVE do you want to watch?"
+  ],
+  "paywall": {
+    "headline": "Your first gift starts at R$ 0,90",
+    "uses_answers": false
+  },
+  "rebuild": "each Meta ad opens its own first launch: a first screen in the ad’s words, one question, a first win before any price, and a Diamonds sheet sized to one first gift",
+  "ideas": [
+    {"n": 1, "title": "Open on the promise of the ad", "screen": "Arrive", "outcome": "day-1 retention +5–10%"},
+    {"n": 2, "title": "One question, in your own categories", "screen": "One question", "outcome": "day-1 retention +3–8%"},
+    {"n": 3, "title": "A first win before any price", "screen": "First win", "outcome": "first-week retention +5–10%"},
+    {"n": 4, "title": "A first pack sized to one gift", "screen": "Diamonds", "outcome": "first purchases +10–20%"},
+    {"n": 5, "title": "Put the LIVE on the recharge sheet", "screen": "Diamonds", "outcome": "first purchases +3–5%"}
+  ]
+}
